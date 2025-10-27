@@ -1,0 +1,110 @@
+[
+  {
+    "folder": "Cuphead",
+    "path": "C:\\Games\\Cuphead",
+    "inferred_name": "Cuphead",
+    "override_name": "Cuphead",
+    "exe": "C:\\Games\\Cuphead\\Cuphead.exe",
+    "appid": "2613960667",
+    "steamgriddb_id": 3583,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/9a54a33bda21279ea4f263e567096ba1.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/0f27c12b5d79ce8419764f71ac4ba499.png",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/5313bedd354f0d2fcc7dc7beab495033.png"
+  },
+  {
+    "folder": "SILENT HILL f",
+    "path": "C:\\Games\\SILENT HILL f",
+    "inferred_name": "Silent Hill F",
+    "override_name": "Silent Hill F",
+    "exe": "C:\\Games\\SILENT HILL f\\SHf.exe",
+    "appid": "4170449437",
+    "steamgriddb_id": 5436386,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/836fc55095976e7a7c4df140be0ee93e.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/9fa12826259e9181f9e4f023d7c20096.png",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/ac375ff9491f0eb4323c17641ee038ad.png"
+  },
+  {
+    "folder": "IntoTheBreach",
+    "path": "D:\\Games\\IntoTheBreach",
+    "inferred_name": "Into The Breach",
+    "override_name": "Into The Breach",
+    "exe": "D:\\Games\\IntoTheBreach\\Breach.exe",
+    "appid": "2311616871",
+    "steamgriddb_id": 16684,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/57cc6cf1085483203f401a3517b3b520.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/0d1a79a7a3bd6d1eba84915694e1bfe5.jpg",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/bf5cd8b2509011b9502a72296edc14a0.png"
+  },
+  {
+    "folder": "Pacific Drive",
+    "path": "D:\\Games\\Pacific Drive",
+    "inferred_name": "Pacific Drive",
+    "override_name": "Pacific Drive",
+    "exe": "D:\\Games\\Pacific Drive\\Content\\PenDriverPro\\Binaries\\WinGDK\\PenDriverPro-WinGDK-Shipping.exe",
+    "appid": "2672630513",
+    "steamgriddb_id": 5382824,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/13ba95cc870055f49586fc754428d7c6.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/148370abe24df1f4be192fd15de9193d.png",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/b384cf1e04c25c0cd4c0194e16117be2.png"
+  },
+  {
+    "folder": "Pokemon Legends - Z-A",
+    "path": "D:\\Games\\Pokemon Legends - Z-A",
+    "inferred_name": "Pokemon Legends Z A",
+    "override_name": "Pokemon Legends Z A",
+    "exe": "D:\\Games\\Pokemon Legends - Z-A\\Launcher.exe",
+    "appid": "3925202040",
+    "steamgriddb_id": 5445395,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/e0a5caef34b7535c913610b035a2c9ab.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/bd208d220b337b58df9f8492a6a565ab.png",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/37ca625228bb10e80cb2ab26243495c6.png"
+  },
+  {
+    "folder": "The Precinct",
+    "path": "D:\\Games\\The Precinct",
+    "inferred_name": "The Precinct",
+    "override_name": "The Precinct",
+    "exe": "D:\\Games\\The Precinct\\Precinct.exe",
+    "appid": "3214479821",
+    "steamgriddb_id": 5397530,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/08159e1d3756e571208f105621aed63e.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/248cb859e0fce778d31dbab22452cef7.jpg",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/471c68bdef2c3e8e3199c51033192550.png"
+  },
+  {
+    "folder": "The Sims 1",
+    "path": "D:\\Games\\The Sims 1",
+    "inferred_name": "The Sims",
+    "override_name": "The Sims",
+    "exe": "D:\\Games\\The Sims 1\\sims.exe",
+    "appid": "3972521150",
+    "steamgriddb_id": 37838,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/c60880d86249cb6b52cf3ab7eee27480.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/29ddbdb402491a6aa97964a8139a1356.png",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/734f7914f006b750e04d34b488af3406.png"
+  },
+  {
+    "folder": "Trine 5 - A Clockwork Conspiracy",
+    "path": "D:\\Games\\Trine 5 - A Clockwork Conspiracy",
+    "inferred_name": "Trine A Clockwork Conspiracy",
+    "override_name": "Trine A Clockwork Conspiracy",
+    "exe": "D:\\Games\\Trine 5 - A Clockwork Conspiracy\\trine5.exe",
+    "appid": "3886642359",
+    "steamgriddb_id": 5394552,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/e7990d4a7eb3229ec06ebb994019b368.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/40039883020e5593ec8baaa9e12e62ee.png",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/97011bfb6ee589685119df4fd6da087d.png"
+  },
+  {
+    "folder": "Wartales",
+    "path": "D:\\Games\\Wartales",
+    "inferred_name": "Wartales",
+    "override_name": "Wartales",
+    "exe": "D:\\Games\\Wartales\\Content\\Wartales.exe",
+    "appid": "3384890466",
+    "steamgriddb_id": 5287673,
+    "grid_url": "https://cdn2.steamgriddb.com/grid/be770f19f358489adbb4999d20b72fd7.png",
+    "hero_url": "https://cdn2.steamgriddb.com/hero/1b59f25f2650251b89256181613ec91a.jpg",
+    "logo_url": "https://cdn2.steamgriddb.com/logo/844360c30010d0098133a69b372ef454.png"
+  }
+]

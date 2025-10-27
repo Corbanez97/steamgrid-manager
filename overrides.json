@@ -1,0 +1,38 @@
+{
+  "C:\\Games\\Cuphead": {
+    "name": "Cuphead",
+    "exe": "C:\\Games\\Cuphead\\Cuphead.exe"
+  },
+  "C:\\Games\\SILENT HILL f": {
+    "name": "Silent Hill F",
+    "exe": "C:\\Games\\SILENT HILL f\\SHf.exe"
+  },
+  "D:\\Games\\IntoTheBreach": {
+    "name": "Into The Breach",
+    "exe": "D:\\Games\\IntoTheBreach\\Breach.exe"
+  },
+  "D:\\Games\\Pacific Drive": {
+    "name": "Pacific Drive",
+    "exe": "D:\\Games\\Pacific Drive\\Content\\PenDriverPro\\Binaries\\WinGDK\\PenDriverPro-WinGDK-Shipping.exe"
+  },
+  "D:\\Games\\The Precinct": {
+    "name": "The Precinct",
+    "exe": "D:\\Games\\The Precinct\\Precinct.exe"
+  },
+  "D:\\Games\\The Sims 1": {
+    "name": "The Sims",
+    "exe": "D:\\Games\\The Sims 1\\sims.exe"
+  },
+  "D:\\Games\\Trine 5 - A Clockwork Conspiracy": {
+    "name": "Trine A Clockwork Conspiracy",
+    "exe": "D:\\Games\\Trine 5 - A Clockwork Conspiracy\\trine5.exe"
+  },
+  "D:\\Games\\Wartales": {
+    "name": "Wartales",
+    "exe": "D:\\Games\\Wartales\\Content\\Wartales.exe"
+  },
+  "D:\\Games\\Pokemon Legends - Z-A": {
+    "name": "Pokemon Legends Z A",
+    "exe": "D:\\Games\\Pokemon Legends - Z-A\\Launcher.exe"
+  }
+}
